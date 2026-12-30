@@ -1,0 +1,455 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FilingDrift//SEC EDGAR 2027 Filing Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 SEC EDGAR Filing Deadlines (10-K, 10-Q, NT 12b-25)
+X-WR-TIMEZONE:America/New_York
+X-WR-CALDESC:Statutory SEC EDGAR filing deadlines and observed federal holi
+ days for calendar year 2027. Informational purposes only.
+BEGIN:VEVENT
+UID:fy2026-10-k-laf@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:SEC 10-K Due (LAF) - FY2026
+DESCRIPTION:Filer Category: Large Accelerated Filer (LAF)\nPublic Float Thr
+ eshold: >= USD 700M\nPeriod End: 2026-12-31\nStatutory Window: 60 calendar
+  days\nRaw Calculated Date: 2027-03-01\nRollover Note: None (falls on a bu
+ siness day)\nForm 12b-25 (NT 10-K) Notice Due: 2027-03-02\nExtended Deadli
+ ne (+15 calendar days): 2027-03-16\nGuide: https://filingdrift.io/guides/2
+ 027-10-k-deadlines\nFilingDrift provides automated SEC filing extraction a
+ nd factual text comparison for informational purposes only. Not investment
+  advice. Not affiliated with the U.S. Securities and Exchange Commission.
+CATEGORIES:SEC EDGAR,10-K,Filing Deadline
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fy2026-10-k-af@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:SEC 10-K Due (AF) - FY2026
+DESCRIPTION:Filer Category: Accelerated Filer (AF)\nPublic Float Threshold:
+  USD 75M to < USD 700M\nPeriod End: 2026-12-31\nStatutory Window: 75 calen
+ dar days\nRaw Calculated Date: 2027-03-16\nRollover Note: None (falls on a
+  business day)\nForm 12b-25 (NT 10-K) Notice Due: 2027-03-17\nExtended Dea
+ dline (+15 calendar days): 2027-03-31\nGuide: https://filingdrift.io/guide
+ s/2027-10-k-deadlines\nFilingDrift provides automated SEC filing extractio
+ n and factual text comparison for informational purposes only. Not investm
+ ent advice. Not affiliated with the U.S. Securities and Exchange Commissio
+ n.
+CATEGORIES:SEC EDGAR,10-K,Filing Deadline
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fy2026-10-k-naf@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:SEC 10-K Due (NAF) - FY2026
+DESCRIPTION:Filer Category: Non-Accelerated Filer (NAF)\nPublic Float Thres
+ hold: < USD 75M\nPeriod End: 2026-12-31\nStatutory Window: 90 calendar day
+ s\nRaw Calculated Date: 2027-03-31\nRollover Note: None (falls on a busine
+ ss day)\nForm 12b-25 (NT 10-K) Notice Due: 2027-04-01\nExtended Deadline (
+ +15 calendar days): 2027-04-15\nGuide: https://filingdrift.io/guides/2027-
+ 10-k-deadlines\nFilingDrift provides automated SEC filing extraction and f
+ actual text comparison for informational purposes only. Not investment adv
+ ice. Not affiliated with the U.S. Securities and Exchange Commission.
+CATEGORIES:SEC EDGAR,10-K,Filing Deadline
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:q1-2027-10-q-laf@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:SEC 10-Q Due (LAF) - Q1 2027
+DESCRIPTION:Filer Category: Large Accelerated Filer (LAF)\nPublic Float Thr
+ eshold: >= USD 700M\nPeriod End: 2027-03-31\nStatutory Window: 40 calendar
+  days\nRaw Calculated Date: 2027-05-10\nRollover Note: None (falls on a bu
+ siness day)\nForm 12b-25 (NT 10-Q) Notice Due: 2027-05-11\nExtended Deadli
+ ne (+5 calendar days): 2027-05-17\nGuide: https://filingdrift.io/guides/20
+ 27-10-k-deadlines\nFilingDrift provides automated SEC filing extraction an
+ d factual text comparison for informational purposes only. Not investment 
+ advice. Not affiliated with the U.S. Securities and Exchange Commission.
+CATEGORIES:SEC EDGAR,10-Q,Filing Deadline
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:q1-2027-10-q-af@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:SEC 10-Q Due (AF) - Q1 2027
+DESCRIPTION:Filer Category: Accelerated Filer (AF)\nPublic Float Threshold:
+  USD 75M to < USD 700M\nPeriod End: 2027-03-31\nStatutory Window: 40 calen
+ dar days\nRaw Calculated Date: 2027-05-10\nRollover Note: None (falls on a
+  business day)\nForm 12b-25 (NT 10-Q) Notice Due: 2027-05-11\nExtended Dea
+ dline (+5 calendar days): 2027-05-17\nGuide: https://filingdrift.io/guides
+ /2027-10-k-deadlines\nFilingDrift provides automated SEC filing extraction
+  and factual text comparison for informational purposes only. Not investme
+ nt advice. Not affiliated with the U.S. Securities and Exchange Commission
+ .
+CATEGORIES:SEC EDGAR,10-Q,Filing Deadline
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:q1-2027-10-q-naf@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:SEC 10-Q Due (NAF) - Q1 2027
+DESCRIPTION:Filer Category: Non-Accelerated Filer (NAF)\nPublic Float Thres
+ hold: < USD 75M\nPeriod End: 2027-03-31\nStatutory Window: 45 calendar day
+ s\nRaw Calculated Date: 2027-05-15\nRollover Note: 2027-05-15 is Saturday\
+ ; 2027-05-16 is Sunday -> rolled forward to Monday\, May 17\, 2027\nForm 1
+ 2b-25 (NT 10-Q) Notice Due: 2027-05-18\nExtended Deadline (+5 calendar day
+ s): 2027-05-24\nGuide: https://filingdrift.io/guides/2027-10-k-deadlines\n
+ FilingDrift provides automated SEC filing extraction and factual text comp
+ arison for informational purposes only. Not investment advice. Not affilia
+ ted with the U.S. Securities and Exchange Commission.
+CATEGORIES:SEC EDGAR,10-Q,Filing Deadline
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:q2-2027-10-q-laf@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:SEC 10-Q Due (LAF) - Q2 2027
+DESCRIPTION:Filer Category: Large Accelerated Filer (LAF)\nPublic Float Thr
+ eshold: >= USD 700M\nPeriod End: 2027-06-30\nStatutory Window: 40 calendar
+  days\nRaw Calculated Date: 2027-08-09\nRollover Note: None (falls on a bu
+ siness day)\nForm 12b-25 (NT 10-Q) Notice Due: 2027-08-10\nExtended Deadli
+ ne (+5 calendar days): 2027-08-16\nGuide: https://filingdrift.io/guides/20
+ 27-10-k-deadlines\nFilingDrift provides automated SEC filing extraction an
+ d factual text comparison for informational purposes only. Not investment 
+ advice. Not affiliated with the U.S. Securities and Exchange Commission.
+CATEGORIES:SEC EDGAR,10-Q,Filing Deadline
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:q2-2027-10-q-af@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:SEC 10-Q Due (AF) - Q2 2027
+DESCRIPTION:Filer Category: Accelerated Filer (AF)\nPublic Float Threshold:
+  USD 75M to < USD 700M\nPeriod End: 2027-06-30\nStatutory Window: 40 calen
+ dar days\nRaw Calculated Date: 2027-08-09\nRollover Note: None (falls on a
+  business day)\nForm 12b-25 (NT 10-Q) Notice Due: 2027-08-10\nExtended Dea
+ dline (+5 calendar days): 2027-08-16\nGuide: https://filingdrift.io/guides
+ /2027-10-k-deadlines\nFilingDrift provides automated SEC filing extraction
+  and factual text comparison for informational purposes only. Not investme
+ nt advice. Not affiliated with the U.S. Securities and Exchange Commission
+ .
+CATEGORIES:SEC EDGAR,10-Q,Filing Deadline
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:q2-2027-10-q-naf@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:SEC 10-Q Due (NAF) - Q2 2027
+DESCRIPTION:Filer Category: Non-Accelerated Filer (NAF)\nPublic Float Thres
+ hold: < USD 75M\nPeriod End: 2027-06-30\nStatutory Window: 45 calendar day
+ s\nRaw Calculated Date: 2027-08-14\nRollover Note: 2027-08-14 is Saturday\
+ ; 2027-08-15 is Sunday -> rolled forward to Monday\, Aug 16\, 2027\nForm 1
+ 2b-25 (NT 10-Q) Notice Due: 2027-08-17\nExtended Deadline (+5 calendar day
+ s): 2027-08-23\nGuide: https://filingdrift.io/guides/2027-10-k-deadlines\n
+ FilingDrift provides automated SEC filing extraction and factual text comp
+ arison for informational purposes only. Not investment advice. Not affilia
+ ted with the U.S. Securities and Exchange Commission.
+CATEGORIES:SEC EDGAR,10-Q,Filing Deadline
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:q3-2027-10-q-laf@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:SEC 10-Q Due (LAF) - Q3 2027
+DESCRIPTION:Filer Category: Large Accelerated Filer (LAF)\nPublic Float Thr
+ eshold: >= USD 700M\nPeriod End: 2027-09-30\nStatutory Window: 40 calendar
+  days\nRaw Calculated Date: 2027-11-09\nRollover Note: None (falls on a bu
+ siness day)\nForm 12b-25 (NT 10-Q) Notice Due: 2027-11-10\nExtended Deadli
+ ne (+5 calendar days): 2027-11-15\nGuide: https://filingdrift.io/guides/20
+ 27-10-k-deadlines\nFilingDrift provides automated SEC filing extraction an
+ d factual text comparison for informational purposes only. Not investment 
+ advice. Not affiliated with the U.S. Securities and Exchange Commission.
+CATEGORIES:SEC EDGAR,10-Q,Filing Deadline
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:q3-2027-10-q-af@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:SEC 10-Q Due (AF) - Q3 2027
+DESCRIPTION:Filer Category: Accelerated Filer (AF)\nPublic Float Threshold:
+  USD 75M to < USD 700M\nPeriod End: 2027-09-30\nStatutory Window: 40 calen
+ dar days\nRaw Calculated Date: 2027-11-09\nRollover Note: None (falls on a
+  business day)\nForm 12b-25 (NT 10-Q) Notice Due: 2027-11-10\nExtended Dea
+ dline (+5 calendar days): 2027-11-15\nGuide: https://filingdrift.io/guides
+ /2027-10-k-deadlines\nFilingDrift provides automated SEC filing extraction
+  and factual text comparison for informational purposes only. Not investme
+ nt advice. Not affiliated with the U.S. Securities and Exchange Commission
+ .
+CATEGORIES:SEC EDGAR,10-Q,Filing Deadline
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:q3-2027-10-q-naf@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:SEC 10-Q Due (NAF) - Q3 2027
+DESCRIPTION:Filer Category: Non-Accelerated Filer (NAF)\nPublic Float Thres
+ hold: < USD 75M\nPeriod End: 2027-09-30\nStatutory Window: 45 calendar day
+ s\nRaw Calculated Date: 2027-11-14\nRollover Note: 2027-11-14 is Sunday ->
+  rolled forward to Monday\, Nov 15\, 2027\nForm 12b-25 (NT 10-Q) Notice Du
+ e: 2027-11-16\nExtended Deadline (+5 calendar days): 2027-11-22\nGuide: ht
+ tps://filingdrift.io/guides/2027-10-k-deadlines\nFilingDrift provides auto
+ mated SEC filing extraction and factual text comparison for informational 
+ purposes only. Not investment advice. Not affiliated with the U.S. Securit
+ ies and Exchange Commission.
+CATEGORIES:SEC EDGAR,10-Q,Filing Deadline
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sec-holiday-2027-01-01-new-year-s-day@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:SEC EDGAR Closed - New Year's Day
+DESCRIPTION:Observed Date: 2027-01-01\nActual Holiday Date: 2027-01-01\nNot
+ e: Observed Friday\, Jan 1\, 2027\nEDGAR does not accept filings on federa
+ l holidays\; statutory due dates roll forward to the next business day.\nF
+ ilingDrift provides automated SEC filing extraction and factual text compa
+ rison for informational purposes only. Not investment advice. Not affiliat
+ ed with the U.S. Securities and Exchange Commission.
+CATEGORIES:SEC EDGAR,Federal Holiday
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sec-holiday-2027-01-18-martin-luther-king-jr-day@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:SEC EDGAR Closed - Martin Luther King Jr. Day
+DESCRIPTION:Observed Date: 2027-01-18\nActual Holiday Date: 2027-01-18\nNot
+ e: Third Monday in January\nEDGAR does not accept filings on federal holid
+ ays\; statutory due dates roll forward to the next business day.\nFilingDr
+ ift provides automated SEC filing extraction and factual text comparison f
+ or informational purposes only. Not investment advice. Not affiliated with
+  the U.S. Securities and Exchange Commission.
+CATEGORIES:SEC EDGAR,Federal Holiday
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sec-holiday-2027-02-15-presidents-day-washington-s-birthday@filingdrift
+ .io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:SEC EDGAR Closed - Presidents' Day (Washington's Birthday)
+DESCRIPTION:Observed Date: 2027-02-15\nActual Holiday Date: 2027-02-15\nNot
+ e: Third Monday in February\nEDGAR does not accept filings on federal holi
+ days\; statutory due dates roll forward to the next business day.\nFilingD
+ rift provides automated SEC filing extraction and factual text comparison 
+ for informational purposes only. Not investment advice. Not affiliated wit
+ h the U.S. Securities and Exchange Commission.
+CATEGORIES:SEC EDGAR,Federal Holiday
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sec-holiday-2027-05-31-memorial-day@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:SEC EDGAR Closed - Memorial Day
+DESCRIPTION:Observed Date: 2027-05-31\nActual Holiday Date: 2027-05-31\nNot
+ e: Last Monday in May\nEDGAR does not accept filings on federal holidays\;
+  statutory due dates roll forward to the next business day.\nFilingDrift p
+ rovides automated SEC filing extraction and factual text comparison for in
+ formational purposes only. Not investment advice. Not affiliated with the 
+ U.S. Securities and Exchange Commission.
+CATEGORIES:SEC EDGAR,Federal Holiday
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sec-holiday-2027-06-18-juneteenth-national-independence-day-observed@fi
+ lingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:SEC EDGAR Closed - Juneteenth National Independence Day (Observed)
+DESCRIPTION:Observed Date: 2027-06-18\nActual Holiday Date: 2027-06-19\nNot
+ e: Actual date June 19 is Saturday\; observed Friday\, June 18\nEDGAR does
+  not accept filings on federal holidays\; statutory due dates roll forward
+  to the next business day.\nFilingDrift provides automated SEC filing extr
+ action and factual text comparison for informational purposes only. Not in
+ vestment advice. Not affiliated with the U.S. Securities and Exchange Comm
+ ission.
+CATEGORIES:SEC EDGAR,Federal Holiday
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sec-holiday-2027-07-05-independence-day-observed@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:SEC EDGAR Closed - Independence Day (Observed)
+DESCRIPTION:Observed Date: 2027-07-05\nActual Holiday Date: 2027-07-04\nNot
+ e: Actual date July 4 is Sunday\; observed Monday\, July 5\nEDGAR does not
+  accept filings on federal holidays\; statutory due dates roll forward to 
+ the next business day.\nFilingDrift provides automated SEC filing extracti
+ on and factual text comparison for informational purposes only. Not invest
+ ment advice. Not affiliated with the U.S. Securities and Exchange Commissi
+ on.
+CATEGORIES:SEC EDGAR,Federal Holiday
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sec-holiday-2027-09-06-labor-day@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:SEC EDGAR Closed - Labor Day
+DESCRIPTION:Observed Date: 2027-09-06\nActual Holiday Date: 2027-09-06\nNot
+ e: First Monday in September\nEDGAR does not accept filings on federal hol
+ idays\; statutory due dates roll forward to the next business day.\nFiling
+ Drift provides automated SEC filing extraction and factual text comparison
+  for informational purposes only. Not investment advice. Not affiliated wi
+ th the U.S. Securities and Exchange Commission.
+CATEGORIES:SEC EDGAR,Federal Holiday
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sec-holiday-2027-10-11-columbus-day@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:SEC EDGAR Closed - Columbus Day
+DESCRIPTION:Observed Date: 2027-10-11\nActual Holiday Date: 2027-10-11\nNot
+ e: Second Monday in October\nEDGAR does not accept filings on federal holi
+ days\; statutory due dates roll forward to the next business day.\nFilingD
+ rift provides automated SEC filing extraction and factual text comparison 
+ for informational purposes only. Not investment advice. Not affiliated wit
+ h the U.S. Securities and Exchange Commission.
+CATEGORIES:SEC EDGAR,Federal Holiday
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sec-holiday-2027-11-11-veterans-day@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:SEC EDGAR Closed - Veterans Day
+DESCRIPTION:Observed Date: 2027-11-11\nActual Holiday Date: 2027-11-11\nNot
+ e: Fixed date\; Thursday\nEDGAR does not accept filings on federal holiday
+ s\; statutory due dates roll forward to the next business day.\nFilingDrif
+ t provides automated SEC filing extraction and factual text comparison for
+  informational purposes only. Not investment advice. Not affiliated with t
+ he U.S. Securities and Exchange Commission.
+CATEGORIES:SEC EDGAR,Federal Holiday
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sec-holiday-2027-11-25-thanksgiving-day@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:SEC EDGAR Closed - Thanksgiving Day
+DESCRIPTION:Observed Date: 2027-11-25\nActual Holiday Date: 2027-11-25\nNot
+ e: Fourth Thursday in November\nEDGAR does not accept filings on federal h
+ olidays\; statutory due dates roll forward to the next business day.\nFili
+ ngDrift provides automated SEC filing extraction and factual text comparis
+ on for informational purposes only. Not investment advice. Not affiliated 
+ with the U.S. Securities and Exchange Commission.
+CATEGORIES:SEC EDGAR,Federal Holiday
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sec-holiday-2027-12-24-christmas-day-observed@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:SEC EDGAR Closed - Christmas Day (Observed)
+DESCRIPTION:Observed Date: 2027-12-24\nActual Holiday Date: 2027-12-25\nNot
+ e: Actual date Dec 25 is Saturday\; observed Friday\, Dec 24\nEDGAR does n
+ ot accept filings on federal holidays\; statutory due dates roll forward t
+ o the next business day.\nFilingDrift provides automated SEC filing extrac
+ tion and factual text comparison for informational purposes only. Not inve
+ stment advice. Not affiliated with the U.S. Securities and Exchange Commis
+ sion.
+CATEGORIES:SEC EDGAR,Federal Holiday
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sec-holiday-2027-12-31-new-year-s-day-2028-observed@filingdrift.io
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:SEC EDGAR Closed - New Year's Day 2028 (Observed)
+DESCRIPTION:Observed Date: 2027-12-31\nActual Holiday Date: 2028-01-01\nNot
+ e: Actual date Jan 1\, 2028 is Saturday\; observed Friday\, Dec 31\, 2027 
+ (5 U.S.C. 6103(b))\nEDGAR does not accept filings on federal holidays\; st
+ atutory due dates roll forward to the next business day.\nFilingDrift prov
+ ides automated SEC filing extraction and factual text comparison for infor
+ mational purposes only. Not investment advice. Not affiliated with the U.S
+ . Securities and Exchange Commission.
+CATEGORIES:SEC EDGAR,Federal Holiday
+URL:https://filingdrift.io/guides/2027-10-k-deadlines
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
